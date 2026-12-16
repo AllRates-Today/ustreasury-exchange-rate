@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-30 by U.S. Department of the Treasury — 145 rates, first 60 shown. Updated 2026-11-30.</summary>
+<summary>Table as text: published 2026-12-15 by U.S. Department of the Treasury — 145 rates, first 60 shown. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -53,7 +53,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 | USD | BMD | quarterly | 1 |
 | USD | BND | quarterly | 1.277 |
 | USD | BOB | quarterly | 11.96 |
-| USD | BRL | quarterly | 5.205 |
+| USD | BRL | quarterly | 5.781 |
 | USD | BSD | quarterly | 1 |
 | USD | BWP | quarterly | 13.889 |
 | USD | BYN | quarterly | 3.029 |
